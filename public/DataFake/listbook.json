@@ -1,0 +1,187 @@
+[
+  {
+    "title": "Sách nổi bật",
+    "books": [
+      {
+        "name": "Cuốn Theo Chiều Gió",
+        "image": "https://th.bing.com/th/id/OIP.--BVOGleDwLn0Zo5D3sFXgHaHa?rs=1&pid=ImgDetMain",
+        "author": "Margaret Mitchell",
+        "description": "Tiểu thuyết lịch sử kinh điển về thời kỳ nội chiến Mỹ, với nhân vật Scarlett O’Hara.",
+        "chapters": [
+          {
+            "title": "Chương 1: Tara Plantation",
+            "pages": [
+              "Scarlett O’Hara là con gái lớn của gia đình chủ đồn điền Tara, miền Nam nước Mỹ..."
+            ]
+          },
+          {
+            "title": "Chương 2: Scarlett O’Hara",
+            "pages": [
+              "Buổi dạ tiệc bắt đầu với sự hiện diện của các quý tộc miền Nam.",
+              "Scarlett tỏ rõ cá tính mạnh mẽ...",
+              "Đây cũng là nơi định mệnh đưa cô gặp Rhett Butler lần đầu tiên."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nhà Giả Kim",
+        "image": "https://down-vn.img.susercontent.com/file/1afbf7e5ee656f00543619174a8839cb",
+        "author": "Paulo Coelho",
+        "description": "Cuốn sách kể về hành trình đi tìm kho báu và khám phá bản thân của một cậu bé chăn cừu.",
+        "chapters": [
+          {
+            "title": "Chương 1: Giấc mơ",
+            "pages": [
+              "Cậu bé chăn cừu Santiago liên tục mơ về một kho báu gần Kim Tự Tháp Ai Cập...",
+              "Buổi dạ tiệc bắt đầu với sự hiện diện của các quý tộc miền Nam.",
+              "Scarlett tỏ rõ cá tính mạnh mẽ...",
+              "Đây cũng là nơi định mệnh đưa cô gặp Rhett Butler lần đầu tiên."
+            ]
+          },
+          {
+            "title": "Chương 2: Thành phố Tangier",
+            "pages": [
+              "Santiago đến châu Phi và bị lừa mất tiền...",
+              "Cậu tích lũy vốn và tiếp tục hành trình tìm kho báu."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thiền và Não Bộ",
+        "image": "data:image/jpeg;base64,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",
+        "author": "James H. Austin",
+        "description": "Kết hợp giữa khoa học thần kinh và thiền định để hiểu rõ hơn về bản thân.",
+        "chapters": [
+          {
+            "title": "Chương 1: Giấc mơ",
+            "pages": [
+              "Cậu bé chăn cừu Santiago liên tục mơ về một kho báu gần Kim Tự Tháp Ai Cập...",
+              "Buổi dạ tiệc bắt đầu với sự hiện diện của các quý tộc miền Nam.",
+              "Scarlett tỏ rõ cá tính mạnh mẽ...",
+              "Đây cũng là nơi định mệnh đưa cô gặp Rhett Butler lần đầu tiên."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Elon Musk",
+        "image": "https://th.bing.com/th/id/OIP.7U5F6lq4zHj7eZ4fC4EKdwHaHa?w=183&h=183&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+        "author": "Ashlee Vance",
+        "description": "Tiểu sử đầy cảm hứng về doanh nhân vĩ đại đứng sau Tesla, SpaceX và nhiều công ty công nghệ.",
+        "chapters": []
+      },
+      {
+        "name": "Lược Sử Thời Gian",
+        "image": "https://th.bing.com/th/id/OIP.lji0x0CIq7GPJrUzqD1khgAAAA?w=173&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+        "author": "Stephen Hawking",
+        "description": "Khám phá các bí ẩn của vũ trụ và thời gian theo góc nhìn của nhà vật lý thiên tài.",
+        "chapters": []
+      },
+      {
+        "name": "Kỷ Luật Bản Thân",
+        "image": "https://th.bing.com/th/id/OIP.CJfWMuXsG0tlyazDeyzswAHaHa?w=182&h=183&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+        "author": "Roy Baumeister",
+        "description": "Cuốn sách hướng dẫn cách rèn luyện ý chí và kỷ luật để thành công trong cuộc sống.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Tiểu thuyết",
+    "books": [
+      {
+        "name": "Bố Già",
+        "image": "https://th.bing.com/th/id/OIP.G-xPC6ShoBwlVvajKzE7wAHaHa?w=175&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7  ",
+        "author": "Mario Puzo",
+        "description": "Câu chuyện về thế giới mafia và gia đình Corleone lừng danh.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Khoa học",
+    "books": [
+      {
+        "name": "Lược Sử Thời Gian",
+        "image": "https://th.bing.com/th/id/OIP.34_bcGMfQIII2BrsZ6t1ugHaFj?w=212&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+        "author": "Stephen Hawking",
+        "description": "Khám phá các bí ẩn của vũ trụ và thời gian theo góc nhìn của nhà vật lý thiên tài.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Lịch sử",
+    "books": [
+      {
+        "name": "Sapiens: Lược Sử Loài Người",
+        "image": "https://th.bing.com/th/id/OIP.XMXEkVxYR6WsbU01mG3TkAHaHa?w=156&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+        "author": "Yuval Noah Harari",
+        "description": "Một cái nhìn toàn cảnh về lịch sử nhân loại từ thời kỳ săn bắt hái lượm đến hiện đại.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Văn học",
+    "books": [
+      {
+        "name": "Trăm Năm Cô Đơn",
+        "image": "/images/tram-nam-co-don.jpg",
+        "author": "Gabriel García Márquez",
+        "description": "Kiệt tác văn học về gia tộc Buendía và ngôi làng Macondo huyền bí.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Phát triển bản thân",
+    "books": [
+      {
+        "name": "Kỷ Luật Bản Thân",
+        "image": "/images/ky-luat-ban-than.jpg",
+        "author": "Roy Baumeister",
+        "description": "Cuốn sách hướng dẫn cách rèn luyện ý chí và kỷ luật để thành công trong cuộc sống.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Sách mới",
+    "books": [
+      {
+        "name": "Thiền và Não Bộ",
+        "image": "/images/thien-va-nao-bo.jpg",
+        "author": "James H. Austin",
+        "description": "Kết hợp giữa khoa học thần kinh và thiền định để hiểu rõ hơn về bản thân.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Sách phổ biến",
+    "books": [
+      {
+        "name": "Nhà Giả Kim",
+        "image": "/images/nha-gia-kim.jpg",
+        "author": "Paulo Coelho",
+        "description": "Cuốn sách kể về hành trình đi tìm kho báu và khám phá bản thân của một cậu bé chăn cừu.",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "title": "Bán chạy",
+    "books": [
+      {
+        "name": "Elon Musk",
+        "image": "/images/elon-musk.jpg",
+        "author": "Ashlee Vance",
+        "description": "Tiểu sử đầy cảm hứng về doanh nhân vĩ đại đứng sau Tesla, SpaceX và nhiều công ty công nghệ.",
+        "chapters": []
+      }
+    ]
+  }
+]

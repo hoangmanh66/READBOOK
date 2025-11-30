@@ -1,0 +1,47 @@
+.book-section {
+    margin: 20px 0;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #104e8b;
+    border-bottom: 2px solid #104e8b;
+    display: inline-block;
+    padding-bottom: 4px;
+  }
+  
+  .book-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  
+  .book-card {
+    width: 120px;
+    text-align: center;
+    background-color: #f5f5f5;
+    padding: 8px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .book-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+  
+  .book-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  
+  .book-name {
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #333;
+  }
+  
